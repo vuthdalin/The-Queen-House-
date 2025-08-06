@@ -60,7 +60,7 @@ export default function ServiceCard({ service, onAddToCart, onViewDetails }: Ser
           <Eye className="h-4 w-4 mr-2" />
           Details
         </Button>
-        <Button size="sm" className="flex-1 bg-rose-600 hover:bg-rose-700" onClick={onAddToCart}>
+        <Button size="sm" className="flex-1 bg-[#f7a000] hover:bg-[#dd9000]" onClick={onAddToCart}>
           <ShoppingCart className="h-4 w-4 mr-2" />
           Add to Cart
         </Button>

@@ -211,8 +211,8 @@ export default function BeautyClinicMenu() {
         </div>
 
         {/* Desktop sidebar */}
-        <SidebarProvider>
-          <Sidebar className="hidden md:flex border-r" collapsible="none">
+        <SidebarProvider >
+          <Sidebar className="hidden md:flex border-r w-52" collapsible="none">
             <SidebarContent>
               <SidebarGroup>
                 <SidebarGroupLabel>Service Categories</SidebarGroupLabel>
@@ -237,7 +237,7 @@ export default function BeautyClinicMenu() {
           {/* Main content */}
           <main className="flex-1 p-4 md:p-6">
             <div className="flex justify-between items-center mb-6">
-              <h2 className="text-2xl font-semibold text-rose-800">{selectedCategory}</h2>
+              <h2 className="text-2xl font-semibold text-[#f7a000]">{selectedCategory}</h2>
               <p className="text-sm text-muted-foreground">
                 {filteredServices.length} service{filteredServices.length !== 1 ? "s" : ""} available
               </p>

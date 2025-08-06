@@ -90,7 +90,7 @@ export default function ServiceDetailModal({ service, onClose, onAddToCart }: Se
 
           <div className="mt-8">
             <Button
-              className="w-full bg-rose-600 hover:bg-rose-700"
+              className="w-full  bg-[#f7a000] hover:bg-[#dd9000]"
               onClick={() => {
                 onAddToCart()
                 onClose()
